@@ -20,8 +20,8 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: farhanchowdhury738
-          cards: contributions,languages
+          cards: contributions,languages,momentum
           output-dir: assets
           themes: light,dark
-          palette: green
+          palette: blue
           commit: true
