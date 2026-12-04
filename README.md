@@ -8,7 +8,14 @@
 </p>
 
 
+## 📈 Contribution Momentum
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg" />
+    <img width="65%" src="./assets/momentum.light.svg" alt="Contribution Momentum" />
+  </picture>
+</p>
 
 
 ## 💻 Programming Languages
