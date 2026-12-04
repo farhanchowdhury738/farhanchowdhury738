@@ -1,3 +1,24 @@
+## 📈 GitHub Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+    <img width="65%" src="./assets/contributions.light.svg" alt="GitHub Contributions" />
+  </picture>
+</p>
+
+
+
+
+
+## 💻 Programming Languages
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
+    <img width="65%" src="./assets/languages.light.svg" alt="Programming Languages" />
+  </picture>
+</p>
+
 <h1 align="center">Hi, I'm Farhan Chowdhury</h1>
 
 <p align="center">
@@ -53,23 +74,6 @@ I'm a Computer Science and Engineering undergraduate at **American International
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farhanchowdhury7389@gmail.com)
 
 
-## 📈 GitHub Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
-    <img width="65%" src="./assets/contributions.light.svg" alt="GitHub Contributions" />
-  </picture>
-</p>
-
-<p align="center">
-  <img width="27%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=farhanchowdhury738&theme=github" alt="GitHub Stats" />
-  <img width="27%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=farhanchowdhury738&theme=github" alt="Programming Languages" />
-</p>
-
-<p align="center">
-  <img width="55%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farhanchowdhury738&theme=github" alt="GitHub Profile Details" />
-</p>
 
 
 
