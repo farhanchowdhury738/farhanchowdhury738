@@ -1,86 +1,57 @@
-<!-- ======================= HERO SECTION ======================= -->
 
 <h1 align="center">Hi, I'm Farhan Chowdhury</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=farhanchowdhury738&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  Full-Stack Web Developer | CSE Student | Problem Solver
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=farhanchowdhury738&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
 
 ## 👨‍💻 About Me
 
-I'm **Farhan Chowdhury**, an undergraduate Computer Science student at **American International University-Bangladesh (AIUB)**, currently pursuing my BSc in CSE and expected to graduate in **July 2027**.
+I'm a Computer Science and Engineering undergraduate at **American International University-Bangladesh (AIUB)**, expected to graduate in **July 2027**.
 
-I'm interested in building web applications, solving programming problems, and exploring data science using R.
-
-
-## 💼 What I Do
-
-- 🌐 **Web Application Development** — Currently learning php [Sep, 2026]
-- 💻 **Competitive Programming** — Solving problems using C++
-- 📊 **Data Science with R** — Exploring data science
+- Full-stack web application development
+- Competitive programming with C++
+- Data science and data mining with R
+- Interested in building practical software solutions
 
 
+## 📌 Featured Projects
 
-## 📌 Featured Project
-
-### Faculty Finder
-
-A university-focused web application designed to help students easily find faculty information and class schedules.
-
-**Key features:**
-
-* Faculty information
-* Class schedules and timings
-
-<p>
-  <a href="https://aiub-faculty-solution.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-Visit%20Project-2ea44f?style=for-the-badge" alt="Live Demo"/>
-  </a>
-</p>
+| Name | Key Features | Technologies | Live |
+|---|---|---|---|
+| **FreeTime Finder** | Schedule & free time | <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase,postgres" height="25"/> | [![Visit](https://img.shields.io/badge/Visit_Project-2ea44f?style=flat-square)](https://ieee-freetime-finder.vercel.app/) |
+| **HireLink** | Jobs & applications | <img src="https://skillicons.dev/icons?i=cs,dotnet,bootstrap" height="25"/> | [![Visit](https://img.shields.io/badge/Visit_Project-2ea44f?style=flat-square)](http://hirelinks.runasp.net/) |
+| **Faculty Finder** | Faculty & schedules | <img src="https://skillicons.dev/icons?i=html,css,js" height="25"/> | [![Visit](https://img.shields.io/badge/Visit_Project-2ea44f?style=flat-square)](https://aiub-faculty-solution.netlify.app/) |
 
 
-## 🛠️ Languages & Technologies
+## 🛠️ Technologies & Tools
 
-### Programming Languages
+**Programming Languages**
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-</p>
+[![Languages](https://skillicons.dev/icons?i=c,cpp,cs,java,python,r,js,ts,php)](https://skillicons.dev)
 
-### Web Development
+**Frontend & Backend**
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40" alt="PHP"/>
-</p>
+[![Web Development](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,nodejs,dotnet)](https://skillicons.dev)
 
-### Database
+**Database**
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="50" height="50" alt="MySQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="45" height="45" alt="Oracle"/>
-</p>
+[![Database](https://skillicons.dev/icons?i=mysql,postgres,supabase)](https://skillicons.dev)
 
+`Microsoft SQL Server` `Oracle Database`
 
-## 💻 Coding Profile
+**Development & Deployment**
 
-<p align="left">
-  <a href="https://codeforces.com/profile/farhanchowdhury738" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
-  </a>
-</p>
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,vercel,netlify)](https://skillicons.dev)
 
+## 🔗 Connect With Me
 
-## Connect With Me
-
-**Email:** [farhanchowdhury7389@gmail.com](mailto:farhanchowdhury7389@gmail.com)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/farhanchowdhury738)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farhanchowdhury7389@gmail.com)
 
 
 ## 📊 GitHub Statistics
