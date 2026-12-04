@@ -15,13 +15,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Generate Contribution Card
+      - name: Generate Profile Cards
         uses: seijikohara/profile-cards-action@v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: farhanchowdhury738
-          cards: contributions
+          cards: contributions,languages
           output-dir: assets
           themes: light,dark
           palette: green
+          language-limit: 8
           commit: true
