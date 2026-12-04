@@ -49,31 +49,6 @@ My interests and areas of focus include:
 
 [![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,vercel,netlify)](https://skillicons.dev)
 
-## GitHub Analytics
-
-<!-- Contribution Overview -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
-    <img width="65%" src="./assets/contributions.light.svg" alt="GitHub Contributions" />
-  </picture>
-</p>
-
-<!-- Programming Language Distribution -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
-    <img width="65%" src="./assets/languages.light.svg" alt="Programming Languages" />
-  </picture>
-</p>
-
-<!-- Contribution Momentum -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg" />
-    <img width="65%" src="./assets/momentum.light.svg" alt="Contribution Momentum" />
-  </picture>
-</p>
 
 
 ## 🔗 Connect With Me
@@ -86,3 +61,34 @@ My interests and areas of focus include:
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
+
+
+## GitHub Analytics
+
+<!-- Contribution Overview -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+    <img width="75%"  src="./assets/contributions.light.svg" alt="GitHub Contributions" />
+  </picture>
+</p>
+
+<!-- Programming Languages & Contribution Momentum -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
+    <img width="53%" height="300" src="./assets/languages.light.svg" alt="Programming Languages" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg" />
+    <img width="45%" height="300" src="./assets/momentum.light.svg" alt="Contribution Momentum" />
+  </picture>
+</p>
+
+
+
+
+
+
+
