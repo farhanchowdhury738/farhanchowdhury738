@@ -24,5 +24,4 @@ jobs:
           output-dir: assets
           themes: light,dark
           palette: green
-          language-limit: 8
           commit: true
